@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "clustering-comparison"
+version = "0.1.0"
+description = "Compare EM-Clustering and K-Means"
+authors = ["Ivan Khrop <hrop.ivan@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+scikit-learn = "^1.7.1"
+seaborn = "^0.13.2"
+ipykernel = "^6.30.1"
+imageio = "^2.37.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
